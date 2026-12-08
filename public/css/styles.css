@@ -77,3 +77,24 @@ background-position: center;
 .product-card h2 {
     font-weight: bold;
 }
+.product-card {
+    border: none;
+    border-radius: 12px;
+    background-color: var(--white);
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.product-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.product-card .card-body {
+    text-align: center;
+}
+
+.product-card:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
