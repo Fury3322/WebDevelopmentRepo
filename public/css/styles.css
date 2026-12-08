@@ -1,0 +1,39 @@
+:root {
+    --cream: #f8f3eb;
+    --brown: #302017;
+    --coffee: #a36332;
+    --white: #ffffff;
+    --spacing: 1rem;
+    --font-main: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: var(--cream);
+    color: var(--brown);
+    font-family: var(--font-main);
+}
+.hero {
+    background-color: var(--brown);
+    color: var(--white);
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.coffee-btn {
+    background-color: var(--coffee);
+    color: var(--white);
+    padding: 12px 25px;
+    border-radius: 25px;
+}
+
+.coffee-btn:hover {
+    background-color: #80451e;
+    color: var(--white);
+}
+
+
