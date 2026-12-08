@@ -49,7 +49,11 @@ app.get('/', (req, res) => {
   // set specifics for <head>
   head={title: "Home - Week 1"}
   // pass object to to render in "index"
-  res.render('index', {state, head});
+  res.render('index', {
+    state,
+    head,
+    products: products.slice(0, 4)
+});
   // send this to terminal where node app is running
   console.log('home')
 

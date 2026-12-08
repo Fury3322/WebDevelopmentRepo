@@ -32,6 +32,12 @@ body {
     background-color: var(--brown);
     color: var(--white);
     padding: 100px 20px;
+    background-image: linear-gradient(
+    90deg, rgba(0,0,0,0.8), transparent
+), url('/images/hero.webp');
+
+background-size: cover;
+background-position: center;
 }
 
 .hero h1 {
@@ -49,4 +55,25 @@ body {
 .coffee-btn:hover {
     background-color: var(--coffee);
     color: var(--white);
+}
+.product-card {
+    border: 0;
+    border-radius: 12px;
+    background-color: var(--white);
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.product-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.product-card .card-body {
+    text-align: center;
+}
+
+.product-card h2 {
+    font-weight: bold;
 }

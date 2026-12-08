@@ -8,4 +8,34 @@
             </a>
         </div>
     </section>
+    <section class="container py-4">
+    <h2>Our Top Picks</h2>
+
+    <div class="row g-3">
+    {{#each products}}
+    <div class="col-6 col-md-4 col-lg-3">
+        <article class="card product-card h-100">
+            <a href="/product/{{id}}">
+                <img src="{{image}}"
+                     alt="{{alt}}"
+                     class="card-img-top">
+            </a>
+
+            <div class="card-body">
+                <h2 class="h6">{{name}}</h2>
+                <p>{{euro price}}</p>
+
+                <button type="button"
+                        class="btn coffee-btn w-100"
+                        data-add-to-cart="{{id}}">
+                    Add to Cart
+                </button>
+
+                <p data-cart-message aria-live="polite"></p>
+            </div>
+        </article>
+    </div>
+    {{/each}}   
+    </div>
+</section>
 </main>
