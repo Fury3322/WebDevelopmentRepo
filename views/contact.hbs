@@ -1,7 +1,114 @@
-<main>
-    <h1>Contact</h1>
-    <p>This is content on the contact page. 
-        This will be replaced with your own content when you create your contact page.
+<main class="container py-5">
 
-        </p>
+    <h1 class="text-center mb-3">Contact Us</h1>
+
+    <p class="text-center mb-5">
+        Have a question? We would love to hear from you.
+    </p>
+
+    <div class="row g-4">
+
+        <div class="col-12 col-lg-5">
+
+            <section class="contact-box h-100">
+
+                <h2 class="h4 mb-4">Get in Touch</h2>
+
+                <h3 class="h6">Email</h3>
+                <p>hello@brewlife.example</p>
+
+                <h3 class="h6">Location</h3>
+                <p>Sligo, Ireland</p>
+
+                <h3 class="h6">Opening Hours</h3>
+                <p>Monday - Friday: 9:00 - 17:00</p>
+                <p>Saturday: 10:00 - 16:00</p>
+                <p>Sunday: Closed</p>
+
+                <img src="/images/hero.webp"
+                     alt="Freshly brewed coffee"
+                     class="contact-image mt-3">
+
+            </section>
+
+        </div>
+
+        <div class="col-12 col-lg-7">
+
+            <section class="contact-box">
+
+                <h2 class="h4 mb-4">Send Us a Message</h2>
+
+                <form id="contact-form">
+
+                    <div class="mb-3">
+                        <label for="name" class="form-label">
+                            Full Name
+                        </label>
+                        <input type="text"
+                               id="name"
+                               class="form-control"
+                               autocomplete="name"
+                               required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">
+                            Email Address
+                        </label>
+                        <input type="email"
+                               id="email"
+                               class="form-control"
+                               autocomplete="email"
+                               required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="subject" class="form-label">
+                            Subject
+                        </label>
+                        <select id="subject"
+                                class="form-select"
+                                required>
+                            <option value="">Select a subject</option>
+                            <option>General Enquiry</option>
+                            <option>Product Question</option>
+                            <option>Order Support</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="message" class="form-label">
+                            Message
+                        </label>
+                        <textarea id="message"
+                                  class="form-control"
+                                  rows="5"
+                                  required></textarea>
+                    </div>
+
+                    <p class="small">
+                        Demo form. No message will be sent.
+                    </p>
+
+                    <button type="submit"
+                            class="btn coffee-btn w-100">
+                        Send Message
+                    </button>
+
+                    <p id="contact-message"
+                       class="mt-3"
+                       role="status"></p>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </div>
+
 </main>
+
+<script src="/js/contact.js" defer></script>

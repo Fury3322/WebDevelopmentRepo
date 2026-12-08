@@ -476,3 +476,78 @@ background-position: center;
     margin-bottom: 0;
     color: #756457;
 }
+/* Contact Page */
+
+.contact-box {
+    background-color: var(--white);
+    border-radius: 16px;
+    padding: clamp(1rem, 4vw, 2rem);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.contact-box h2,
+.contact-box h3 {
+    color: var(--brown);
+    font-weight: bold;
+}
+
+.contact-box .form-control,
+.contact-box .form-select {
+    background-color: var(--cream);
+    border: 1px solid #d5c5b5;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.contact-box .form-control:focus,
+.contact-box .form-select:focus {
+    border-color: var(--coffee);
+    box-shadow: 0 0 0 3px rgba(163, 99, 50, 0.2);
+}
+
+.contact-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+#contact-message {
+    color: #287233;
+    font-weight: bold;
+}
+
+/* Footer */
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.brew-footer {
+    margin-top: auto;
+    background-color: var(--brown);
+    color: var(--cream);
+    padding: 40px 0 20px;
+}
+
+.brew-footer h2 {
+    color: var(--caramel);
+    font-weight: bold;
+    margin-bottom: var(--spacing);
+}
+
+.brew-footer a {
+    color: var(--cream);
+    text-decoration: none;
+}
+
+.brew-footer a:hover {
+    color: var(--caramel);
+    text-decoration: underline;
+}
+
+.brew-footer li {
+    margin-bottom: 10px;
+}
