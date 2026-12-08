@@ -39,7 +39,14 @@ app.set('views',  'views');
 
 // where to find static files - css, images, js
 
-app.use(express.static('public'));
+// Performance optimisation
+const compression = require('compression');
+
+app.use(compression());
+
+app.use(express.static('public', {
+    maxAge: '1d'
+}));
 
 // home page or home route
 // Home page
