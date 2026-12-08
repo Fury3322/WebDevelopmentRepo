@@ -685,3 +685,29 @@ body {
         padding-bottom: 90px;
     }
 }
+/* Accessibility */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #a36332;
+    outline-offset: 3px;
+}
+
+.brew-nav a:focus-visible,
+.brew-footer a:focus-visible,
+.mobile-nav a:focus-visible {
+    outline-color: var(--caramel);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .product-card {
+        transition: none;
+    }
+
+    .product-card:hover {
+        transform: none;
+    }
+}
