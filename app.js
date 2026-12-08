@@ -183,6 +183,13 @@ app.get('/register', (req, res) => {
 
     res.render('register', { state, head });
 });
+// About Us route
+app.get('/about', (req, res) => {
+    const state = { about: true };
+    const head = { title: 'About Us | BrewLife' };
+
+    res.render('about', { state, head });
+});
 
 app.listen(PORT, (error) => {
   // error is only set if the server could not start
