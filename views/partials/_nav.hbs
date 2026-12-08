@@ -1,19 +1,12 @@
 <nav class="navbar navbar-expand-md navbar-dark brew-nav">
     <div class="container">
+
         <a class="navbar-brand fw-bold" href="/">
             ☕ BrewLife
         </a>
 
-        <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#mainNav"
-                aria-controls="mainNav"
-                aria-expanded="false"
-                aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-
         <div class="collapse navbar-collapse" id="mainNav">
+
             <ul class="navbar-nav mx-auto">
                 <li class="nav-item">
                     <a class="nav-link" href="/">Home</a>
@@ -36,6 +29,32 @@
             <a class="nav-link text-white" href="/login">
                 Account
             </a>
+
         </div>
+
     </div>
+</nav>
+
+<nav class="mobile-nav d-md-none" aria-label="Mobile navigation">
+
+    <a href="/">
+        <span aria-hidden="true">⌂</span>
+        Home
+    </a>
+
+    <a href="/shop">
+        <span aria-hidden="true">☕</span>
+        Shop
+    </a>
+
+    <a href="/cart">
+        <span aria-hidden="true">🛒</span>
+        Cart (<span data-cart-count>0</span>)
+    </a>
+
+    <a href="/login">
+        <span aria-hidden="true">♙</span>
+        Account
+    </a>
+
 </nav>

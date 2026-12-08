@@ -643,3 +643,45 @@ body {
 .brew-footer li {
     margin-bottom: 10px;
 }
+/* Mobile bottom navigation */
+
+.mobile-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--brown);
+    padding: 10px 0;
+    padding-bottom: max(10px, env(safe-area-inset-bottom));
+    box-shadow: 0 -3px 12px rgba(0, 0, 0, 0.15);
+}
+
+.mobile-nav a {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--cream);
+    font-size: 0.8rem;
+    text-decoration: none;
+    min-height: 48px;
+}
+
+.mobile-nav a > span:first-child {
+    font-size: 1.4rem;
+}
+
+.mobile-nav a:hover,
+.mobile-nav a:focus-visible {
+    color: var(--caramel);
+}
+
+@media (max-width: 767.98px) {
+    body {
+        padding-bottom: 90px;
+    }
+}

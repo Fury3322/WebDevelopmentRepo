@@ -6,6 +6,9 @@
         "description": "Rich espresso coffee beans with a smooth chocolate flavour. 250g.",
         "price": 14.99,
         "image": "/images/products/espresso.webp",
+        "imageSmall": "/images/products/espresso-small.webp",
+        "imageWidth": 379,
+        "smallWidth": 240,
         "alt": "BrewLife Espresso Beans 250g"
     },
     {
@@ -15,6 +18,9 @@
         "description": "Smooth and balanced coffee beans for everyday brewing. 250g.",
         "price": 13.99,
         "image": "/images/products/house-blend.webp",
+        "imageSmall": "/images/products/house-blend-small.webp",
+        "imageWidth": 367,
+        "smallWidth": 233,
         "alt": "BrewLife House Blend Coffee 250g"
     },
     {
@@ -24,6 +30,9 @@
         "description": "Premium ceramic mug designed for lattes and cappuccinos.",
         "price": 12.99,
         "image": "/images/products/latte-mug.webp",
+        "imageSmall": "/images/products/latte-mug-small.webp",
+        "imageWidth": 383,
+        "smallWidth": 240,
         "alt": "BrewLife ceramic latte mug"
     },
     {
@@ -33,6 +42,9 @@
         "description": "Classic glass French press for rich and fresh coffee.",
         "price": 24.99,
         "image": "/images/products/french-press.webp",
+        "imageSmall": "/images/products/french-press-small.webp",
+        "imageWidth": 381,
+        "smallWidth": 239,
         "alt": "BrewLife glass French press"
     },
     {
@@ -42,6 +54,9 @@
         "description": "Smooth decaffeinated ground coffee with a rich flavour. 250g.",
         "price": 11.99,
         "image": "/images/products/decaf.webp",
+        "imageSmall": "/images/products/decaf-small.webp",
+        "imageWidth": 371,
+        "smallWidth": 233,
         "alt": "BrewLife Decaf Coffee 250g"
     },
     {
@@ -51,6 +66,9 @@
         "description": "Manual coffee grinder for freshly ground coffee beans.",
         "price": 34.99,
         "image": "/images/products/grinder.webp",
+        "imageSmall": "/images/products/grinder-small.webp",
+        "imageWidth": 367,
+        "smallWidth": 230,
         "alt": "BrewLife manual coffee grinder"
     }
 ]
