@@ -2,6 +2,7 @@
     --cream: #f8f3eb;
     --brown: #302017;
     --coffee: #a36332;
+    --caramel: #edb67d;
     --white: #ffffff;
     --spacing: 1rem;
     --font-main: Arial, sans-serif;
@@ -13,6 +14,20 @@ body {
     color: var(--brown);
     font-family: var(--font-main);
 }
+
+.brew-nav {
+    background-color: var(--brown);
+    padding: var(--spacing);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+.nav-link:hover {
+    color: var(--caramel);
+}
+
 .hero {
     background-color: var(--brown);
     color: var(--white);
@@ -20,20 +35,18 @@ body {
 }
 
 .hero h1 {
-    font-size: 3rem;
+    font-size: clamp(2rem, 5vw, 3.5rem);
     font-weight: bold;
 }
 
 .coffee-btn {
-    background-color: var(--coffee);
-    color: var(--white);
-    padding: 12px 25px;
+    background-color: var(--caramel);
+    color: var(--brown);
     border-radius: 25px;
+    padding: 12px 25px;
 }
 
 .coffee-btn:hover {
-    background-color: #80451e;
+    background-color: var(--coffee);
     color: var(--white);
 }
-
-
