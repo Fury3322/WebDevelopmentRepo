@@ -194,3 +194,133 @@ background-position: center;
 .product-benefits p {
     margin: 8px 0;
 }
+/* Shopping Cart */
+
+.cart-container {
+    background-color: var(--white);
+    padding: clamp(1rem, 3vw, 2rem);
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.cart-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--spacing);
+    padding: 20px 0;
+    border-bottom: 1px solid #e1d5c9;
+}
+
+.cart-item img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.cart-item-details {
+    flex: 1;
+    min-width: 130px;
+}
+
+.cart-item-details a {
+    color: var(--brown);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cart-item-details a:hover {
+    text-decoration: underline;
+}
+
+.cart-item .price {
+    color: #756457;
+    margin: 5px 0;
+}
+
+.cart-item input {
+    width: 65px;
+    padding: 8px;
+    border: 1px solid #d5c5b5;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.line-total {
+    font-weight: bold;
+    margin: 0;
+}
+
+.cart-item button {
+    background-color: transparent;
+    color: #a52a2a;
+    border: 1px solid #a52a2a;
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+
+.cart-item button:hover {
+    background-color: #a52a2a;
+    color: var(--white);
+}
+
+.cart-summary {
+    background-color: var(--cream);
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 25px;
+    text-align: right;
+}
+
+.cart-summary p {
+    font-size: 1.5rem;
+    color: var(--brown);
+}
+
+.checkout-link {
+    display: inline-block;
+    background-color: var(--caramel);
+    color: var(--brown);
+    padding: 14px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.checkout-link:hover {
+    background-color: var(--coffee);
+    color: var(--white);
+}
+
+/* Mobile cart */
+
+@media (max-width: 576px) {
+    .cart-item {
+        gap: 10px;
+    }
+
+    .cart-item img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .cart-item-details {
+        flex-basis: calc(100% - 85px);
+    }
+
+    .cart-summary {
+        text-align: center;
+    }
+
+    .checkout-link {
+        width: 100%;
+        text-align: center;
+    }
+}

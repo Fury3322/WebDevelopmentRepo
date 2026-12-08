@@ -1,8 +1,13 @@
-<main>
-  <h1>Your cart</h1>
-  <div id="cart-items"></div>
-</main>
+<main class="container py-5">
 
-{{!-- because the cart is stored in the browser, 
-not on the server. cart.js finds id="cart-items" 
-and builds the cart’s HTML inside it. --}}
+    <a href="/shop" class="back-link">
+        &larr; Continue Shopping
+    </a>
+
+    <h1 class="mt-4 mb-4">Your Shopping Cart</h1>
+
+    <section class="cart-container" aria-label="Shopping cart">
+        <div id="cart-items"></div>
+    </section>
+
+</main>
