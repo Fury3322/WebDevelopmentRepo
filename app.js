@@ -168,6 +168,21 @@ app.get('/api/products', (req, res) => {
 // Start the server
 // this code will give an error if the port is already in use,
 //  for example if you have another terminal running the app
+// Login route
+app.get('/login', (req, res) => {
+    const state = { login: true };
+    const head = { title: 'Login | BrewLife' };
+
+    res.render('login', { state, head });
+});
+
+// Register route
+app.get('/register', (req, res) => {
+    const state = { register: true };
+    const head = { title: 'Register | BrewLife' };
+
+    res.render('register', { state, head });
+});
 
 app.listen(PORT, (error) => {
   // error is only set if the server could not start

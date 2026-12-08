@@ -1,0 +1,89 @@
+<main class="container py-5">
+
+    <section class="account-box">
+
+        <h1>Create Account</h1>
+
+        <p class="account-subtitle">
+            Join BrewLife and enjoy better coffee.
+        </p>
+
+        <form id="register-form">
+
+            <div class="mb-3">
+                <label for="fullName" class="form-label">
+                    Full Name
+                </label>
+
+                <input type="text"
+                       id="fullName"
+                       class="form-control"
+                       autocomplete="name"
+                       placeholder="Enter your name"
+                       required>
+            </div>
+
+            <div class="mb-3">
+                <label for="email" class="form-label">
+                    Email Address
+                </label>
+
+                <input type="email"
+                       id="email"
+                       class="form-control"
+                       autocomplete="email"
+                       placeholder="Enter your email"
+                       required>
+            </div>
+
+            <div class="mb-3">
+                <label for="password" class="form-label">
+                    Password
+                </label>
+
+                <input type="password"
+                       id="password"
+                       class="form-control"
+                       autocomplete="new-password"
+                       minlength="8"
+                       placeholder="Minimum 8 characters"
+                       required>
+            </div>
+
+            <div class="mb-3">
+                <label for="confirmPassword" class="form-label">
+                    Confirm Password
+                </label>
+
+                <input type="password"
+                       id="confirmPassword"
+                       class="form-control"
+                       autocomplete="new-password"
+                       required>
+            </div>
+
+            <p class="small">
+                Demo only. Please use sample details.
+            </p>
+
+            <button type="submit"
+                    class="btn coffee-btn w-100">
+                Create Account
+            </button>
+
+            <p id="account-message"
+               class="account-message"
+               role="status"></p>
+
+        </form>
+
+        <p class="account-bottom">
+            Already have an account?
+            <a href="/login">Sign In</a>
+        </p>
+
+    </section>
+
+</main>
+
+<script src="/js/account.js" defer></script>
