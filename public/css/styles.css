@@ -98,3 +98,38 @@ background-position: center;
 .product-card:hover {
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
 }
+.shop-filters {
+    background-color: var(--white);
+    padding: var(--spacing);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.shop-filters h2 {
+    color: var(--brown);
+    font-weight: bold;
+}
+
+.shop-filters label {
+    color: var(--brown);
+    font-weight: 500;
+}
+
+.shop-filters .form-select,
+.shop-filters .form-control {
+    border: 1px solid #d5c5b5;
+    border-radius: 8px;
+    background-color: var(--cream);
+    color: var(--brown);
+}
+
+.shop-filters .form-select:focus,
+.shop-filters .form-control:focus {
+    border-color: var(--coffee);
+    box-shadow: 0 0 0 3px rgba(163, 99, 50, 0.2);
+}
+
+[data-cart-message] {
+    color: #356b35;
+    font-size: 0.8rem;
+}

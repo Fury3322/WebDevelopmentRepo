@@ -68,13 +68,57 @@ app.get('/contact', (req, res) => {
   });
 
 
-// shop route - lists every product
 app.get('/shop', (req, res) => {
-  const state = { shop: true };
-  const head = { title: 'Shop' };
-  // pass the whole products array to the "shop" view
-  // the view loops over it with {{#each products}}
-  res.render('shop', { state, head, products });
+    const state = { shop: true };
+    const head = { title: 'Shop | BrewLife' };
+
+    const category = req.query.category || 'All';
+    const maxPrice = req.query.maxPrice || '';
+    const sort = req.query.sort || 'default';
+
+    let filteredProducts = [...products];
+
+    if (category !== 'All') {
+        filteredProducts = filteredProducts.filter(
+            product => product.category === category
+        );
+    }
+
+    if (maxPrice !== '' && Number(maxPrice) >= 0) {
+        filteredProducts = filteredProducts.filter(
+            product => product.price <= Number(maxPrice)
+        );
+    }
+
+    if (sort === 'low') {
+        filteredProducts.sort((a, b) => a.price - b.price);
+    }
+
+    if (sort === 'high') {
+        filteredProducts.sort((a, b) => b.price - a.price);
+    }
+
+    const categories = [
+        'All',
+        'Coffee Beans',
+        'Ground Coffee',
+        'Accessories',
+        'Equipment'
+    ].map(name => ({
+        name: name,
+        selected: name === category
+    }));
+
+    res.render('shop', {
+        state,
+        head,
+        products: filteredProducts,
+        categories,
+        maxPrice,
+        lowSelected: sort === 'low',
+        highSelected: sort === 'high',
+        resultCount: filteredProducts.length
+    });
 });
 
 // product detail route - :id is a route parameter

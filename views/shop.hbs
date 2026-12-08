@@ -1,41 +1,151 @@
 
 <main class="container py-4">
+
     <h1 class="mb-4">Shop</h1>
 
-    <div class="row g-3">
-        {{#each products}}
-        <div class="col-6 col-md-4 col-lg-3">
-            <article class="card product-card h-100">
+    <div class="row g-4">
 
-                <a href="/product/{{id}}">
-                    <img src="{{image}}"
-                         alt="{{alt}}"
-                         class="card-img-top"
-                         loading="lazy">
+        <aside class="col-12 col-lg-3">
+
+            <form action="/shop" method="GET" class="shop-filters">
+
+                <h2 class="h5 mb-3">Filters</h2>
+
+                <div class="mb-3">
+                    <label for="category" class="form-label">
+                        Category
+                    </label>
+
+                    <select id="category"
+                            name="category"
+                            class="form-select">
+
+                        {{#each categories}}
+                        <option value="{{name}}"
+                            {{#if selected}}selected{{/if}}>
+                            {{name}}
+                        </option>
+                        {{/each}}
+
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label for="maxPrice" class="form-label">
+                        Maximum price (€)
+                    </label>
+
+                    <input type="number"
+                           id="maxPrice"
+                           name="maxPrice"
+                           class="form-control"
+                           min="0"
+                           step="0.01"
+                           value="{{maxPrice}}"
+                           placeholder="Any price">
+                </div>
+
+                <div class="mb-3">
+                    <label for="sort" class="form-label">
+                        Sort by
+                    </label>
+
+                    <select id="sort"
+                            name="sort"
+                            class="form-select">
+
+                        <option value="default">Default</option>
+
+                        <option value="low"
+                            {{#if lowSelected}}selected{{/if}}>
+                            Price: Low to High
+                        </option>
+
+                        <option value="high"
+                            {{#if highSelected}}selected{{/if}}>
+                            Price: High to Low
+                        </option>
+
+                    </select>
+                </div>
+
+                <button type="submit"
+                        class="btn coffee-btn w-100">
+                    Apply Filters
+                </button>
+
+                <a href="/shop"
+                   class="btn btn-outline-secondary w-100 mt-2">
+                    Reset Filters
                 </a>
 
-                <div class="card-body d-flex flex-column">
+            </form>
 
-                    <h2 class="h5">{{name}}</h2>
+        </aside>
 
-                    <p class="product-category">
-                        {{category}}
-                    </p>
+        <section class="col-12 col-lg-9"
+                 aria-label="Product catalogue">
 
-                    <p class="product-price">
-                        {{euro price}}
-                    </p>
+            <p class="mb-3">
+                Showing {{resultCount}} products
+            </p>
 
-                    <button type="button"
-                            class="btn coffee-btn w-100 mt-auto"
-                            data-add-to-cart="{{id}}">
-                        Add to Cart
-                    </button>
+            <div class="row g-3">
+
+                {{#each products}}
+
+                <div class="col-6 col-md-4 col-xl-3">
+
+                    <article class="card product-card h-100">
+
+                        <a href="/product/{{id}}">
+                            <img src="{{image}}"
+                                 alt="{{alt}}"
+                                 class="card-img-top"
+                                 loading="lazy">
+                        </a>
+
+                        <div class="card-body d-flex flex-column">
+
+                            <h2 class="h6">{{name}}</h2>
+
+                            <p class="product-category">
+                                {{category}}
+                            </p>
+
+                            <p class="product-price">
+                                {{euro price}}
+                            </p>
+
+                            <button type="button"
+                                    class="btn coffee-btn w-100 mt-auto"
+                                    data-add-to-cart="{{id}}">
+                                Add to Cart
+                            </button>
+
+                            <p class="small mb-0"
+                               data-cart-message
+                               aria-live="polite"></p>
+
+                        </div>
+
+                    </article>
 
                 </div>
 
-            </article>
-        </div>
-        {{/each}}
+                {{else}}
+
+                <div class="col-12">
+                    <p>No products match your filters.</p>
+                    <a href="/shop">View all products</a>
+                </div>
+
+                {{/each}}
+
+            </div>
+
+        </section>
+
     </div>
+
 </main>
