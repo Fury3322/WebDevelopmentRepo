@@ -42,20 +42,20 @@ app.set('views',  'views');
 app.use(express.static('public'));
 
 // home page or home route
+// Home page
 app.get('/', (req, res) => {
 
-  // set active for navigation
-  state={home:true}
-  // set specifics for <head>
-  head={title: "Home - Week 1"}
-  // pass object to to render in "index"
-  res.render('index', {
-    state,
-    head,
-    products: products.slice(0, 4)
-});
-  // send this to terminal where node app is running
-  console.log('home')
+    const state = { home: true };
+
+    const head = {
+        title: 'BrewLife | Premium Coffee Online'
+    };
+
+    res.render('index', {
+        state,
+        head,
+        products: products.slice(0, 4)
+    });
 
 });
 

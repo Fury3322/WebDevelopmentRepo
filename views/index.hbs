@@ -1,41 +1,122 @@
 <main>
+
     <section class="hero">
-        <div class="container">
-            <h1>Premium Coffee Online</h1>
+
+        <div class="container hero-content">
+
+            <h1>Premium<br>Coffee Online</h1>
+
             <p>Better coffee. Better mornings.</p>
+
             <a href="/shop" class="btn coffee-btn">
-                Shop Coffee
+                Shop Now &rarr;
             </a>
+
         </div>
-    </section>
-    <section class="container py-4">
-    <h2>Our Top Picks</h2>
 
-    <div class="row g-3">
-    {{#each products}}
-    <div class="col-6 col-md-4 col-lg-3">
-        <article class="card product-card h-100">
-            <a href="/product/{{id}}">
-                <img src="{{image}}"
-                     alt="{{alt}}"
-                     class="card-img-top">
+    </section>
+
+    <section class="container py-5">
+
+        <div class="d-flex justify-content-between
+                    align-items-center mb-4">
+
+            <h2 class="mb-0">Our Top Picks</h2>
+
+            <a href="/shop" class="view-all">
+                View all &rsaquo;
             </a>
 
-            <div class="card-body">
-                <h2 class="h6">{{name}}</h2>
-                <p>{{euro price}}</p>
+        </div>
 
-                <button type="button"
-                        class="btn coffee-btn w-100"
-                        data-add-to-cart="{{id}}">
-                    Add to Cart
-                </button>
+        <div class="row g-3">
 
-                <p data-cart-message aria-live="polite"></p>
+            {{#each products}}
+
+            <div class="col-6 col-md-4 col-lg-3">
+
+                <article class="card product-card h-100">
+
+                    <a href="/product/{{id}}">
+
+                        <img src="{{image}}"
+                             alt="{{alt}}"
+                             class="card-img-top"
+                             loading="lazy">
+
+                    </a>
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h2 class="h6">{{name}}</h2>
+
+                        <p class="product-price">
+                            {{euro price}}
+                        </p>
+
+                        <button type="button"
+                                class="btn coffee-btn w-100 mt-auto"
+                                data-add-to-cart="{{id}}">
+                            Add to Cart
+                        </button>
+
+                        <p class="small mb-0"
+                           data-cart-message
+                           aria-live="polite"></p>
+
+                    </div>
+
+                </article>
+
             </div>
-        </article>
-    </div>
-    {{/each}}   
-    </div>
-</section>
+
+            {{/each}}
+
+        </div>
+
+    </section>
+
+    <section class="home-benefits"
+             aria-label="Store benefits">
+
+        <div class="container">
+
+            <div class="row g-4 text-center">
+
+                <div class="col-12 col-md-4">
+
+                    <span class="benefit-icon"
+                          aria-hidden="true">🚚</span>
+
+                    <h2>Free Delivery</h2>
+                    <p>On orders over €50</p>
+
+                </div>
+
+                <div class="col-12 col-md-4">
+
+                    <span class="benefit-icon"
+                          aria-hidden="true">☕</span>
+
+                    <h2>Premium Quality</h2>
+                    <p>Carefully selected coffee</p>
+
+                </div>
+
+                <div class="col-12 col-md-4">
+
+                    <span class="benefit-icon"
+                          aria-hidden="true">🎧</span>
+
+                    <h2>Customer Support</h2>
+                    <p>We are here to help</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
 </main>
